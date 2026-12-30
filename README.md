@@ -1,8 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4C1D95,100:A78BFA&height=220&section=header&text=Ons%20Manai&fontSize=60&fontColor=ffffff&desc=D%C3%A9veloppeuse%20Mobile%20%26%20Full%20Stack&descSize=20&descAlignY=60" width="100%" alt="Ons Manai, Développeuse Mobile et Full Stack">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Flutter+%7C+Angular+%7C+Spring+Boot;Web%2C+mobile+et+IA" alt="Texte animé">
-</p>
 
 <p align="center">
   <img src="banner.png" alt="Ons Manai, Développeuse Mobile et Full Stack junior" width="100%">
