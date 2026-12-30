@@ -1,7 +1,14 @@
-
-
 <p align="center">
   <img src="banner.png" alt="Ons Manai, Développeuse Mobile et Full Stack junior" width="100%">
+</p>
+
+<h1 align="center">Ons Manai</h1>
+<h3 align="center">Full Stack &amp; Mobile Developer</h3>
+<p align="center">Flutter · Angular · Spring Boot</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/manai-ons-50ab14202"><img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:ons.manai2001@gmail.com"><img src="https://img.shields.io/badge/Gmail-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
 </p>
 
 <p align="center">
@@ -94,5 +101,3 @@ Catalogue de produits, panier et authentification.
 ## 💌 Restons en contact
 
 Envie de discuter d'un projet ou d'une opportunité ? Écris-moi sur [LinkedIn](https://www.linkedin.com/in/manai-ons-50ab14202) ou par [email](mailto:ons.manai2001@gmail.com).
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4C1D95,100:A78BFA&height=120&section=footer" width="100%" alt="">
