@@ -5,9 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/manai-ons-50ab14202"><img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:ons.manai2001@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/ons-manai08"><img src="https://img.shields.io/badge/GitHub-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <img src="banner.png" alt="Ons Manai, Développeuse Mobile et Full Stack junior" width="100%">
 </p>
 
 <p align="center">
